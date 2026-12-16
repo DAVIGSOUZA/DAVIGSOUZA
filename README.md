@@ -10,10 +10,22 @@
   <tr>
     <td width=50% align="left">
       <p>
-        🔭  In 2020 I decided to make a career change, I was on an administrative job and started to build scripts for my spreadsheets to optimize my time and reduce errors, the coding part of the job was my favorite, and building tools to become more productive was something amazing. When the pandemic came and we all went remote, suddenly I had all the time I needed to dedicate to my passion, I started studying front-end development and never stopped. Since then I've had the privilege to deliver various exciting projects that helped businesses streamline new products, improve SEO, and boost their income and overall performance.
-      </p>
+       Frontend engineer with more than 5 years of experience building e-commerce and marketplace products for international teams, with focus on Server-Side Rendering (SSR), web performance and SEO.  
+</p>
       <p>
-        🌱 Currently I'm focused on becoming a frontend specialist, but I'm always studying new things like mobile and backend development.
+I work mainly with TypeScript, React and Next.js, supported by Node.js, AWS, Jest and Storybook, with experience across different styling approaches and component architectures, including Tailwind CSS, SCSS, CSS Modules and Styled Components.
+      </p>
+<p>
+I use AI-assisted development tools and agentic coding environments, including Cursor, Claude, OpenCode and Hermes, alongside MCP integrations, custom AI skills, context engineering, prompt engineering and AI-driven testing to accelerate development and improve code quality.
+</p>
+<p>
+I own features end to end, from the frontend to the middleware and the services behind them. 
+</p>
+<p>
+Led the SSR migration of a marketplace product list, in a marketplace with more than 200,000 cars advertised and 5 million monthly hits, reaching an average of 10% monthly organic growth and cutting page load times by 50%. Launched a new sales product that reached 2,500 advertised cars in two months of launch, with an ongoing 500 closed deals monthly. 
+</p>
+<p>
+Today I build storefront features, landing pages, and backoffice tooling for e-commerce brands selling in 11 markets.  
       </p>
     </td>
     <td width=50% align="right">
